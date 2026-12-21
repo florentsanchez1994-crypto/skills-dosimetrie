@@ -1,0 +1,17 @@
+{
+  "name": "skills-dosimetrie",
+  "owner": {
+    "name": "florentsanchez1994-crypto"
+  },
+  "metadata": {
+    "description": "Skills pour développer et vérifier des applications de dosimétrie hors ligne"
+  },
+  "plugins": [
+    {
+      "name": "skills-dosimetrie",
+      "source": "./",
+      "description": "verif-physique, release-app, webapp-testing",
+      "strict": false
+    }
+  ]
+}
